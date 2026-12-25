@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Long Nguyen</title>
 <meta name="description" content="Long Nguyen, builder in Hanoi. Work, education, essays and research.">
 <link rel="preload" href="fonts/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
@@ -47,7 +47,14 @@ main:has([value=Ecosystems]:checked) :is(li:not([data-t=Ecosystems]),section:not
 main:has([value=Building]:checked) :is(li:not([data-t=Building]),section:not(:has([data-t=Building]))){display:none}
 main:has([value=Career]:checked) :is(li:not([data-t=Career]),section:not(:has([data-t=Career]))){display:none}
 main:has([value=Research]:checked) :is(li:not([data-t=Research]),section:not(:has([data-t=Research]))){display:none}
-@media(max-width:900px){header,.past{grid-template-columns:minmax(0,1fr)}}
+.jump{display:none}
+[id]{scroll-margin-top:24px}
+@media(max-width:900px){header,.past{grid-template-columns:minmax(0,1fr)}
+body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,20px,env(safe-area-inset-right));padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.jump{display:flex;position:fixed;z-index:1;inset:auto 0 0;background:var(--i);color:var(--g);padding:0 max(8px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(8px,env(safe-area-inset-left))}
+.jump a{flex:1 1 auto;margin:0;padding:12px 4px;text-align:center;text-decoration:none}
+.jump a:hover{color:inherit}.jump a:active{text-decoration:underline 2px}
+.jump a:focus-visible{outline-color:currentColor;outline-offset:-5px}}
 @media(max-width:600px){.road li{grid-template-columns:auto 1fr;gap:0 12px;padding:9px 0}.road li>span{grid-row:2;grid-column:1/-1}.road li>span:first-child{display:none}.road li i{text-align:left;grid-row:1}}
 </style>
 </head>
@@ -61,8 +68,9 @@ main:has([value=Research]:checked) :is(li:not([data-t=Research]),section:not(:ha
  </div>
  <img src="map.svg" width="3130" height="2030" alt="An inked fantasy map of the journey so far: a coast with a sea serpent, a northern keep, a watchtower town, chained towers in a storm, a crowned frog, and a half-built castle under a crane. A hooded traveller draws the road with a pen and stops where the paper is blank.">
 </header>
+<nav class="jump" aria-label="Sections"><a href="#top">Top</a><a href="#work">Work</a><a href="#education">Education</a><a href="#essays">Essays</a></nav>
 <div class="past">
- <section><h2>Work</h2><ol>
+ <section id="work"><h2>Work</h2><ol>
   <li><span class="yr">2026 – now</span><span><b>Co-founder</b><small>Stealth AI startup</small></span></li>
   <li><span class="yr">2025 – now</span><span><b>Founder</b><small><a href="https://tentou.tech">Tentou</a>, Hanoi. Web3 builders working on AI and IP</small></span></li>
   <li><span class="yr">2021 – 2025</span><span><b>Chief Technology Officer</b><small><a href="https://aura.network">Aura Network</a>, a <span style="white-space:nowrap">layer-1</span> blockchain</small></span></li>
@@ -71,13 +79,13 @@ main:has([value=Research]:checked) :is(li:not([data-t=Research]),section:not(:ha
   <li><span class="yr">2014</span><span><b>Intern, Secure Systems group</b><small>University of Helsinki, Finland</small></span></li>
   <li><span class="yr">2011 – 2013</span><span><b>Software Developer, then Technical Lead</b><small>FPT Software, including six months onsite at Boeing in the US</small></span></li>
  </ol></section>
- <section><h2>Education</h2><ol>
+ <section id="education"><h2>Education</h2><ol>
   <li><span class="yr">2015 – 2019</span><span><b>Doctoral studies, Computer Science</b><small>Université de Lorraine, Nancy, France</small></span></li>
   <li><span class="yr">2013 – 2015</span><span><b>Mobile Computing: Service and Security</b><small>Aalto University, Finland</small></span></li>
   <li><span class="yr">2007 – 2011</span><span><b>Computer Software Engineering</b><small>FPT University, Vietnam</small></span></li>
  </ol></section>
 </div>
-<main>
+<main id="essays">
  <h2>Essays and research</h2>
  <fieldset>
   <legend>Show</legend>
