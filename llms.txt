@@ -28,7 +28,7 @@ Also known as Eledra, or @EledraNguyen on X.
 ## Education
 
 - 2015 – 2019: Doctoral studies, Computer Science, Université de Lorraine, Nancy, France
-- 2013 – 2015: Mobile Computing: Service and Security, Aalto University, Finland
+- 2013 – 2015: Master’s, Mobile Computing: Service and Security, Aalto University, Finland
 - 2007 – 2011: Computer Software Engineering, FPT University, Vietnam
 
 ## Essays

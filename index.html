@@ -74,7 +74,7 @@ body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,
 .jump a:focus-visible{outline-color:currentColor;outline-offset:-5px}
 .jump svg{position:absolute;left:-9px;bottom:100%;width:18px;height:43px;overflow:visible;pointer-events:none;transform:translateX(var(--x)) scaleX(var(--d,1))}
 .jump:not([style]) svg{display:none}}
-@media(max-width:900px) and (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}
+@media(max-width:900px) and (prefers-reduced-motion:no-preference){html.glide{scroll-behavior:smooth}
 .walk svg g{animation:bob .28s infinite alternate ease-in-out}
 .walk .leg{transform-origin:0 -26px;animation:step .28s infinite alternate ease-in-out}.walk .leg+.leg{animation-direction:alternate-reverse}}
 @keyframes bob{from{transform:rotate(-3deg)}to{transform:translateY(-6px) rotate(4deg)}}
@@ -106,7 +106,7 @@ body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,
  </ol></section>
  <section id="education"><h2>Education</h2><ol>
   <li><span class="yr">2015 – 2019</span><span><b>Doctoral studies, Computer Science</b><small>Université de Lorraine, Nancy, France</small></span></li>
-  <li><span class="yr">2013 – 2015</span><span><b>Mobile Computing: Service and Security</b><small>Aalto University, Finland</small></span></li>
+  <li><span class="yr">2013 – 2015</span><span><b>Master’s, Mobile Computing: Service and Security</b><small>Aalto University, Finland</small></span></li>
   <li><span class="yr">2007 – 2011</span><span><b>Computer Software Engineering</b><small>FPT University, Vietnam</small></span></li>
  </ol></section>
 </div>
@@ -176,6 +176,7 @@ body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,
   last=y
  }
  const queue=()=>{due||=requestAnimationFrame(place)}
+ bar.addEventListener('click',()=>document.documentElement.classList.add('glide'))
  addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);document.fonts.ready.then(place);place()
 })()
 </script>
