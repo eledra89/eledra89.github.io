@@ -1,0 +1,66 @@
+# Long Nguyen
+
+> Long Nguyen (Eledra) is a solution architect and builder in Hanoi, focused on web3, fintech and AI. Founder of Tentou, former CTO of Aura Network.
+
+I’m an experienced solution architect focused on web3, fintech and AI, with deep knowledge of security, scaling systems and product design.
+
+Before this I was CTO of Aura Network, a layer-1 blockchain, and before that I worked on security and applied cryptography in Finland and France.
+
+Also known as Eledra, or @EledraNguyen on X.
+
+## Profiles
+
+- [Website](https://eledra.xyz/)
+- [X](https://x.com/EledraNguyen)
+- [LinkedIn](https://www.linkedin.com/in/eledra/)
+- [GitHub](https://github.com/eledra89)
+
+## Work
+
+- 2026 – now: Co-founder, Stealth AI startup
+- 2025 – now: Founder, Tentou, Hanoi. Web3 builders working on AI and IP
+- 2021 – 2025: Chief Technology Officer, Aura Network, a layer-1 blockchain
+- 2018 – 2021: Cyber Security Specialist, Akachain
+- 2014 – 2015: Research Assistant, Aalto University, Finland
+- 2014: Intern, Secure Systems group, University of Helsinki, Finland
+- 2011 – 2013: Software Developer, then Technical Lead, FPT Software, including six months onsite at Boeing in the US
+
+## Education
+
+- 2015 – 2019: Doctoral studies, Computer Science, Université de Lorraine, Nancy, France
+- 2013 – 2015: Mobile Computing: Service and Security, Aalto University, Finland
+- 2007 – 2011: Computer Software Engineering, FPT University, Vietnam
+
+## Essays
+
+- [Web3 × AI](https://x.com/EledraNguyen/status/1926326882527588584): Explainers, 2025-05-25
+- [The Great Mimgration](https://x.com/EledraNguyen/status/1903830394941870239): Building, 2025-03-23
+- [Story: the build-up, the launch and the expectation](https://x.com/EledraNguyen/status/1891203929926779177): Ecosystems, 2025-02-17
+- [sqrAI version 2: what’s been done, what’s coming](https://x.com/EledraNguyen/status/1889862934563819592): Building, 2025-02-13
+- [Building in the New Meta: the AI super cycle and an eventful year](https://x.com/EledraNguyen/status/1886135955545018414): Career, 2025-02-03
+- [An overview of IPFi](https://x.com/EledraNguyen/status/1832080237389332890): Explainers, 2024-09-06
+- [Bullish musings on the market, builders and investors](https://x.com/EledraNguyen/status/1828845403003072527): Ecosystems, 2024-08-29
+- [On the case of Story, Bera and Monad](https://x.com/EledraNguyen/status/1826656116207669335): Ecosystems, 2024-08-22
+- [Story’s $2B valuation round and the road to an L1](https://x.com/EledraNguyen/status/1826292256271397303): Ecosystems, 2024-08-21
+- [Story Protocol and why I’m so bullish on it](https://x.com/EledraNguyen/status/1824109465144263167): Ecosystems, 2024-08-15
+- [Programmable IP](https://x.com/EledraNguyen/status/1805277005606482347): Explainers, 2024-06-24
+- [Builders backing builders](https://x.com/EledraNguyen/status/1804026942343254416): Building, 2024-06-21
+- [Why Aura is moving to EVM compatibility](https://x.com/EledraNguyen/status/1793697979574243339): Building, 2024-05-24
+- [Musings on deep tech, infrastructure and apps in web3](https://x.com/EledraNguyen/status/1787892458615095497): Career, 2024-05-08
+- [Exploring the Interchain ecosystem](https://x.com/EledraNguyen/status/1764314404081074458): Ecosystems, 2024-03-03
+- [Web3, career paths and how to grow in your career](https://x.com/EledraNguyen/status/1759998671285039360): Career, 2024-02-21
+- [Inscriptions on blockchain](https://x.com/EledraNguyen/status/1757457620863172978): Explainers, 2024-02-14
+- [Consensus in blockchain](https://x.com/EledraNguyen/status/1749118217589866736): Explainers, 2024-01-22
+- [Bridges, IBC and cross-chain communication](https://x.com/EledraNguyen/status/1746593279586738195): Explainers, 2024-01-15
+- [Account abstraction, modularity and the Aura story](https://x.com/EledraNguyen/status/1740412075523092952): Explainers, 2023-12-28
+- [What GitHub activity tells you about a project](https://x.com/EledraNguyen/status/1738816658284925211): Explainers, 2023-12-24
+- [Cosmos, the Interchain and its wonders](https://x.com/EledraNguyen/status/1736757114994118656): Ecosystems, 2023-12-18
+- [Account abstraction: what we should know](https://x.com/EledraNguyen/status/1733857693834887184): Explainers, 2023-12-10
+- [Buying an NFT ticket without a wallet](https://x.com/EledraNguyen/status/1729877469669601470): Building, 2023-11-29
+- [Does Aura give grants?](https://x.com/EledraNguyen/status/1724465097228304474): Building, 2023-11-14
+
+## Research papers
+
+- [Blockchain-Based Auditing of Transparent Log Servers](https://hal.science/hal-01917636v1): IFIP Data and Applications Security and Privacy, 2018
+- [Trusternity: Auditing Transparent Log Server with Blockchain](https://inria.hal.science/hal-01883589v1): The Web Conference companion, 2018
+- [OmniShare: Encrypted Cloud Storage for the Multi-Device Era](https://doi.org/10.1109/MIC.2018.043051462): IEEE Internet Computing, 2018
