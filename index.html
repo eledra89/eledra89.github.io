@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long Nguyen</title>
+<meta name="description" content="Long Nguyen, builder in Hanoi. Work, education, essays and research.">
+<link rel="preload" href="fonts/grenze-gotisch.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/grenze.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Grenze;font-weight:400 500;font-display:swap;src:url(fonts/grenze.woff2) format("woff2")}
+@font-face{font-family:"Grenze Gotisch";font-weight:600;font-display:swap;src:url(fonts/grenze-gotisch.woff2) format("woff2")}
+:root{--g:#a9cdbd;--i:#10312f;--a:#a32a1b}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--g);color:var(--i);font:400 20px/1.45 Grenze,Georgia,serif;padding:clamp(24px,5vh,56px) max(5vw,20px) 72px}
+h1,h2,h3{font:600 1em/1 "Grenze Gotisch",Grenze,serif}
+h1{font-size:clamp(64px,8.4vw,136px);line-height:.82;margin-bottom:.22em}
+h2{font-size:38px;margin-bottom:.45em}h3{font-size:28px;margin-bottom:.4em}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{color:var(--a)}a:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+header{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,4vw,72px);align-items:center;margin-bottom:clamp(40px,8vh,88px)}
+header p{max-width:30em;margin-bottom:.8em;text-wrap:pretty}
+img{display:block;width:100%;height:auto}
+nav a{display:inline-block;padding:8px 0;margin-right:1.2em;font-weight:500}
+.past{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:44px clamp(32px,6vw,96px);max-width:1120px;margin-bottom:clamp(48px,9vh,96px)}
+.past section{margin:0}
+.past li{grid-template-columns:6.4em minmax(0,1fr)}
+.past b{font-weight:500}
+main{max-width:1000px}
+fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:28px}
+legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+label{position:relative;padding:9px 0;cursor:pointer}
+label input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+label:hover{color:var(--a)}
+label:has(:checked){font-weight:500;color:var(--a);text-decoration:underline 2px;text-underline-offset:.3em}
+label:has(:focus-visible){outline:3px solid var(--a);outline-offset:2px}
+.road{border-left:4px solid var(--a);border-radius:2px;padding-left:clamp(18px,3vw,36px)}
+section+section{margin-top:36px}
+ol{list-style:none;padding:0}
+li{display:grid;grid-template-columns:4.2em minmax(0,1fr) 6em;gap:0 16px;padding:7px 0;line-height:1.3}
+li>span{text-wrap:pretty}
+time,.yr,li i,small{font-size:17px}
+li i{font-style:normal;text-align:right}
+small{display:block}
+main:has([value=Explainers]:checked) :is(li:not([data-t=Explainers]),section:not(:has([data-t=Explainers]))){display:none}
+main:has([value=Ecosystems]:checked) :is(li:not([data-t=Ecosystems]),section:not(:has([data-t=Ecosystems]))){display:none}
+main:has([value=Building]:checked) :is(li:not([data-t=Building]),section:not(:has([data-t=Building]))){display:none}
+main:has([value=Career]:checked) :is(li:not([data-t=Career]),section:not(:has([data-t=Career]))){display:none}
+main:has([value=Research]:checked) :is(li:not([data-t=Research]),section:not(:has([data-t=Research]))){display:none}
+@media(max-width:900px){header,.past{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.road li{grid-template-columns:auto 1fr;gap:0 12px;padding:9px 0}.road li>span{grid-row:2;grid-column:1/-1}.road li>span:first-child{display:none}.road li i{text-align:left;grid-row:1}}
+</style>
+</head>
+<body>
+<header>
+ <div>
+  <h1>Long Nguyen</h1>
+  <p>Builder in Hanoi, working on something new.</p>
+  <p>Before this I was CTO of Aura Network, a <span style="white-space:nowrap">layer-1</span> blockchain, and before that I worked on security and applied cryptography in Finland and France.</p>
+  <nav aria-label="Profiles"><a href="https://x.com/EledraNguyen">X</a><a href="https://www.linkedin.com/in/eledra/">LinkedIn</a><a href="https://github.com/eledra89">GitHub</a></nav>
+ </div>
+ <img src="map.svg" width="3130" height="2030" alt="An inked fantasy map of the journey so far: a coast with a sea serpent, a northern keep, a watchtower town, chained towers in a storm, a crowned frog, and a half-built castle under a crane. A hooded traveller draws the road with a pen and stops where the paper is blank.">
+</header>
+<div class="past">
+ <section><h2>Work</h2><ol>
+  <li><span class="yr">2026 – now</span><span><b>Co-founder</b><small>Stealth AI startup</small></span></li>
+  <li><span class="yr">2025 – now</span><span><b>Founder</b><small>Tentou, Hanoi. Web3 builders working on AI and IP</small></span></li>
+  <li><span class="yr">2021 – 2025</span><span><b>Chief Technology Officer</b><small>Aura Network, a <span style="white-space:nowrap">layer-1</span> blockchain</small></span></li>
+  <li><span class="yr">2018 – 2021</span><span><b>Cyber Security Specialist</b><small>Akachain</small></span></li>
+  <li><span class="yr">2014 – 2015</span><span><b>Research Assistant</b><small>Aalto University, Finland</small></span></li>
+  <li><span class="yr">2014</span><span><b>Intern, Secure Systems group</b><small>University of Helsinki, Finland</small></span></li>
+  <li><span class="yr">2011 – 2013</span><span><b>Software Developer, then Technical Lead</b><small>FPT Software, including six months onsite at Boeing in the US</small></span></li>
+ </ol></section>
+ <section><h2>Education</h2><ol>
+  <li><span class="yr">2015 – 2019</span><span><b>Doctoral studies, Computer Science</b><small>Université de Lorraine, Nancy, France</small></span></li>
+  <li><span class="yr">2013 – 2015</span><span><b>Mobile Computing: Service and Security</b><small>Aalto University, Finland</small></span></li>
+  <li><span class="yr">2007 – 2011</span><span><b>Computer Software Engineering</b><small>FPT University, Vietnam</small></span></li>
+ </ol></section>
+</div>
+<main>
+ <h2>Essays and research</h2>
+ <fieldset>
+  <legend>Show</legend>
+  <label><input type="radio" name="t" value="All" checked>All</label>
+  <label><input type="radio" name="t" value="Explainers">Explainers</label>
+  <label><input type="radio" name="t" value="Ecosystems">Ecosystems</label>
+  <label><input type="radio" name="t" value="Building">Building</label>
+  <label><input type="radio" name="t" value="Career">Career</label>
+  <label><input type="radio" name="t" value="Research">Research</label>
+ </fieldset>
+ <div class="road">
+  <section><h3>2025</h3><ol>
+   <li data-t="Explainers"><time datetime="2025-05-25">25 May</time><span><a href="https://x.com/EledraNguyen/status/1926326882527588584">Web3 × AI</a></span><i>Explainers</i></li>
+   <li data-t="Building"><time datetime="2025-03-23">23 Mar</time><span><a href="https://x.com/EledraNguyen/status/1903830394941870239">The Great Mimgration</a></span><i>Building</i></li>
+   <li data-t="Ecosystems"><time datetime="2025-02-17">17 Feb</time><span><a href="https://x.com/EledraNguyen/status/1891203929926779177">Story: the build-up, the launch and the expectation</a></span><i>Ecosystems</i></li>
+   <li data-t="Building"><time datetime="2025-02-13">13 Feb</time><span><a href="https://x.com/EledraNguyen/status/1889862934563819592">sqrAI version 2: what’s been done, what’s coming</a></span><i>Building</i></li>
+   <li data-t="Career"><time datetime="2025-02-03">3 Feb</time><span><a href="https://x.com/EledraNguyen/status/1886135955545018414">Building in the New Meta: the AI super cycle and an eventful year</a></span><i>Career</i></li>
+  </ol></section>
+  <section><h3>2024</h3><ol>
+   <li data-t="Explainers"><time datetime="2024-09-06">6 Sep</time><span><a href="https://x.com/EledraNguyen/status/1832080237389332890">An overview of IPFi</a></span><i>Explainers</i></li>
+   <li data-t="Ecosystems"><time datetime="2024-08-29">29 Aug</time><span><a href="https://x.com/EledraNguyen/status/1828845403003072527">Bullish musings on the market, builders and investors</a></span><i>Ecosystems</i></li>
+   <li data-t="Ecosystems"><time datetime="2024-08-22">22 Aug</time><span><a href="https://x.com/EledraNguyen/status/1826656116207669335">On the case of Story, Bera and Monad</a></span><i>Ecosystems</i></li>
+   <li data-t="Ecosystems"><time datetime="2024-08-21">21 Aug</time><span><a href="https://x.com/EledraNguyen/status/1826292256271397303">Story’s $2B valuation round and the road to an L1</a></span><i>Ecosystems</i></li>
+   <li data-t="Ecosystems"><time datetime="2024-08-15">15 Aug</time><span><a href="https://x.com/EledraNguyen/status/1824109465144263167">Story Protocol and why I’m so bullish on it</a></span><i>Ecosystems</i></li>
+   <li data-t="Explainers"><time datetime="2024-06-24">24 Jun</time><span><a href="https://x.com/EledraNguyen/status/1805277005606482347">Programmable IP</a></span><i>Explainers</i></li>
+   <li data-t="Building"><time datetime="2024-06-21">21 Jun</time><span><a href="https://x.com/EledraNguyen/status/1804026942343254416">Builders backing builders</a></span><i>Building</i></li>
+   <li data-t="Building"><time datetime="2024-05-24">24 May</time><span><a href="https://x.com/EledraNguyen/status/1793697979574243339">Why Aura is moving to EVM compatibility</a></span><i>Building</i></li>
+   <li data-t="Career"><time datetime="2024-05-08">8 May</time><span><a href="https://x.com/EledraNguyen/status/1787892458615095497">Musings on deep tech, infrastructure and apps in web3</a></span><i>Career</i></li>
+   <li data-t="Ecosystems"><time datetime="2024-03-03">3 Mar</time><span><a href="https://x.com/EledraNguyen/status/1764314404081074458">Exploring the Interchain ecosystem</a></span><i>Ecosystems</i></li>
+   <li data-t="Career"><time datetime="2024-02-21">21 Feb</time><span><a href="https://x.com/EledraNguyen/status/1759998671285039360">Web3, career paths and how to grow in your career</a></span><i>Career</i></li>
+   <li data-t="Explainers"><time datetime="2024-02-14">14 Feb</time><span><a href="https://x.com/EledraNguyen/status/1757457620863172978">Inscriptions on blockchain</a></span><i>Explainers</i></li>
+   <li data-t="Explainers"><time datetime="2024-01-22">22 Jan</time><span><a href="https://x.com/EledraNguyen/status/1749118217589866736">Consensus in blockchain</a></span><i>Explainers</i></li>
+   <li data-t="Explainers"><time datetime="2024-01-15">15 Jan</time><span><a href="https://x.com/EledraNguyen/status/1746593279586738195">Bridges, IBC and cross-chain communication</a></span><i>Explainers</i></li>
+  </ol></section>
+  <section><h3>2023</h3><ol>
+   <li data-t="Explainers"><time datetime="2023-12-28">28 Dec</time><span><a href="https://x.com/EledraNguyen/status/1740412075523092952">Account abstraction, modularity and the Aura story</a></span><i>Explainers</i></li>
+   <li data-t="Explainers"><time datetime="2023-12-24">24 Dec</time><span><a href="https://x.com/EledraNguyen/status/1738816658284925211">What GitHub activity tells you about a project</a></span><i>Explainers</i></li>
+   <li data-t="Ecosystems"><time datetime="2023-12-18">18 Dec</time><span><a href="https://x.com/EledraNguyen/status/1736757114994118656">Cosmos, the Interchain and its wonders</a></span><i>Ecosystems</i></li>
+   <li data-t="Explainers"><time datetime="2023-12-10">10 Dec</time><span><a href="https://x.com/EledraNguyen/status/1733857693834887184">Account abstraction: what we should know</a></span><i>Explainers</i></li>
+   <li data-t="Building"><time datetime="2023-11-29">29 Nov</time><span><a href="https://x.com/EledraNguyen/status/1729877469669601470">Buying an NFT ticket without a wallet</a></span><i>Building</i></li>
+   <li data-t="Building"><time datetime="2023-11-14">14 Nov</time><span><a href="https://x.com/EledraNguyen/status/1724465097228304474">Does Aura give grants?</a></span><i>Building</i></li>
+  </ol></section>
+  <section><h3>2018</h3><ol>
+   <li data-t="Research"><span></span><span>Blockchain-Based Auditing of Transparent Log Servers<small>IFIP Data and Applications Security and Privacy</small></span><i>Research</i></li>
+   <li data-t="Research"><span></span><span>Trusternity: Auditing Transparent Log Server with Blockchain<small>The Web Conference companion</small></span><i>Research</i></li>
+   <li data-t="Research"><span></span><span>OmniShare: Encrypted Cloud Storage for the Multi-Device Era<small>IEEE Internet Computing</small></span><i>Research</i></li>
+  </ol></section>
+ </div>
+</main>
+</body>
+</html>
