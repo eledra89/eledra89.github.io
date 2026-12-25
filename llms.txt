@@ -2,7 +2,7 @@
 
 > Long Nguyen (Eledra) is a solution architect and builder in Hanoi, focused on web3, fintech and AI. Founder of Tentou, former CTO of Aura Network.
 
-I’m an experienced solution architect focused on web3, fintech and AI, with deep knowledge of security, scaling systems and product design.
+I’m a solution architect focused on web3, fintech and AI, with extensive hands-on experience in security, scaling systems and product design.
 
 Before this I was CTO of Aura Network, a layer-1 blockchain, and before that I worked on security and applied cryptography in Finland and France.
 
