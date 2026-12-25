@@ -38,6 +38,8 @@ a:hover{color:var(--a)}a:focus-visible{outline:3px solid var(--a);outline-offset
 header{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,4vw,72px);align-items:center;margin-bottom:clamp(40px,8vh,88px)}
 header p{max-width:30em;margin-bottom:.8em;text-wrap:pretty}
 img{display:block;width:100%;height:auto}
+.map{position:relative}.map svg,.map button{position:absolute;inset:0;width:100%;height:100%}
+.map button{border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}.map button:focus-visible{outline:3px solid var(--a);outline-offset:3px}
 nav a{display:inline-block;padding:8px 0;margin-right:1.2em;font-weight:500}
 .past{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:44px clamp(32px,6vw,96px);max-width:1120px;margin-bottom:clamp(48px,9vh,96px)}
 .past section{margin:0}
@@ -74,8 +76,8 @@ body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,
 .jump a:focus-visible{outline-color:currentColor;outline-offset:-5px}
 .jump svg{position:absolute;left:-9px;bottom:100%;width:18px;height:43px;overflow:visible;pointer-events:none;transform:translateX(var(--x)) scaleX(var(--d,1))}
 .jump:not([style]) svg{display:none}}
-@media(max-width:900px) and (prefers-reduced-motion:no-preference){html.glide{scroll-behavior:smooth}
-.walk svg g{animation:bob .28s infinite alternate ease-in-out}
+@media(max-width:900px) and (prefers-reduced-motion:no-preference){html.glide{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:no-preference){.walk .man{animation:bob .28s infinite alternate ease-in-out}
 .walk .leg{transform-origin:0 -26px;animation:step .28s infinite alternate ease-in-out}.walk .leg+.leg{animation-direction:alternate-reverse}}
 @keyframes bob{from{transform:rotate(-3deg)}to{transform:translateY(-6px) rotate(4deg)}}
 @keyframes step{from{transform:rotate(-28deg)}to{transform:rotate(28deg)}}
@@ -91,9 +93,9 @@ body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,
   <p>Before this I was CTO of Aura Network, a <span style="white-space:nowrap">layer-1</span> blockchain, and before that I worked on security and applied cryptography in Finland and France.</p>
   <nav aria-label="Profiles"><a rel="me" href="https://x.com/EledraNguyen">X</a><a rel="me" href="https://www.linkedin.com/in/eledra/">LinkedIn</a><a rel="me" href="https://github.com/eledra89">GitHub</a></nav>
  </div>
- <img src="map.svg" width="3130" height="2030" alt="An inked fantasy map of the journey so far: a coast with a sea serpent, a northern keep, a watchtower town, chained towers in a storm, a crowned frog, and a half-built castle under a crane. A hooded traveller draws the road with a pen and stops where the paper is blank.">
+ <div class="map"><img src="map.svg" width="3130" height="2030" alt="An inked fantasy map of the journey so far: a coast with a sea serpent, a northern keep, a watchtower town, chained towers in a storm, a crowned frog, and a half-built castle under a crane. A hooded traveller draws the road with a pen and stops where the paper is blank."><svg viewBox="-130 60 3130 2030" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1000 655C1500 690 2100 620 2700 655C3060 675 3060 1335 2700 1345C2000 1380 900 1310 230 1345C-170 1365 -170 2025 230 2035C900 2070 1900 2010 2834 2038" stroke="#c93a28" stroke-width="11"/><g transform="translate(2790,2035) scale(1.5)"><g class="man" stroke="#10312f" stroke-width="2.6"><path class="leg" d="M-3-26L-8 0" stroke-width="6"/><path class="leg" d="M3-26L8 0" stroke-width="6"/><path fill="#c93a28" d="M3-74Q16-48 13-18L-20-12Q-24-46-7-74Z"/><path fill="#c93a28" d="M-10-68Q-18-98 4-96Q16-92 13-76Q4-68-10-68Z"/><ellipse cx="8" cy="-82" rx="5" ry="8" fill="#10312f"/><path d="M10-52L27-50" stroke-width="4"/><path d="M34 2L18-112" stroke-width="3"/><path fill="#a9cdbd" d="M23-74Q38-116 2-152Q-8-112 21-74Z"/><path d="M22-78Q18-118 2-150"/><path fill="#10312f" d="M35 4L28-15L37-16Z"/></g></g></svg><button type="button" hidden aria-label="Replay the journey along the road"></button></div>
 </header>
-<nav class="jump" aria-label="Sections"><a href="#top">Top</a><a href="#work">Work</a><a href="#education">Education</a><a href="#essays">Essays</a><svg viewBox="-26 -154 66 158" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#10312f" stroke-width="2.6"><path class="leg" d="M-3-26L-8 0" stroke-width="6"/><path class="leg" d="M3-26L8 0" stroke-width="6"/><path fill="#c93a28" d="M3-74Q16-48 13-18L-20-12Q-24-46-7-74Z"/><path fill="#c93a28" d="M-10-68Q-18-98 4-96Q16-92 13-76Q4-68-10-68Z"/><ellipse cx="8" cy="-82" rx="5" ry="8" fill="#10312f"/><path d="M10-52L27-50" stroke-width="4"/><path d="M34 2L18-112" stroke-width="3"/><path fill="#a9cdbd" d="M23-74Q38-116 2-152Q-8-112 21-74Z"/><path d="M22-78Q18-118 2-150"/><path fill="#10312f" d="M35 4L28-15L37-16Z"/></g></svg></nav>
+<nav class="jump" aria-label="Sections"><a href="#top">Top</a><a href="#work">Work</a><a href="#education">Education</a><a href="#essays">Essays</a><svg viewBox="-26 -154 66 158" aria-hidden="true"><g class="man" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#10312f" stroke-width="2.6"><path class="leg" d="M-3-26L-8 0" stroke-width="6"/><path class="leg" d="M3-26L8 0" stroke-width="6"/><path fill="#c93a28" d="M3-74Q16-48 13-18L-20-12Q-24-46-7-74Z"/><path fill="#c93a28" d="M-10-68Q-18-98 4-96Q16-92 13-76Q4-68-10-68Z"/><ellipse cx="8" cy="-82" rx="5" ry="8" fill="#10312f"/><path d="M10-52L27-50" stroke-width="4"/><path d="M34 2L18-112" stroke-width="3"/><path fill="#a9cdbd" d="M23-74Q38-116 2-152Q-8-112 21-74Z"/><path d="M22-78Q18-118 2-150"/><path fill="#10312f" d="M35 4L28-15L37-16Z"/></g></svg></nav>
 <div class="past">
  <section id="work"><h2>Work</h2><ol>
   <li><span class="yr">2026 – now</span><span><b>Co-founder</b><small>Stealth AI startup</small></span></li>
@@ -178,7 +180,28 @@ body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,
  const queue=()=>{due||=requestAnimationFrame(place)}
  bar.addEventListener('click',()=>document.documentElement.classList.add('glide'))
  addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);document.fonts.ready.then(place);place()
-})()
+})();
+// Tapping the map replays the journey; tapping again skips to the end.
+(()=>{
+ const map=document.querySelector('.map'),road=map.querySelector('svg>path'),man=map.querySelector('svg>g'),button=map.querySelector('button')
+ const still=matchMedia('(prefers-reduced-motion:reduce)'),home=man.getAttribute('transform'),length=road.getTotalLength(),time=6000;let frame
+ const show=()=>button.hidden=still.matches
+ const stop=()=>{cancelAnimationFrame(frame);frame=0;map.classList.remove('walk');road.removeAttribute('stroke-dasharray');man.setAttribute('transform',home)}
+ button.onclick=()=>{
+  if(frame)return stop()
+  let start,face=1;map.classList.add('walk')
+  const step=now=>{
+   start??=now;const t=(now-start)/time;if(t>=1)return stop()
+   const far=(length-44)*(t<.1?t*t/.18:t>.9?1-(1-t)**2/.18:(t-.05)/.9),p=road.getPointAtLength(far),q=road.getPointAtLength(far+4)
+   if(Math.abs(q.x-p.x)>1)face=q.x<p.x?-1:1
+   road.setAttribute('stroke-dasharray',far+' '+length)
+   man.setAttribute('transform',`translate(${p.x},${p.y}) scale(${1.5*face},1.5)`)
+   frame=requestAnimationFrame(step)
+  }
+  frame=requestAnimationFrame(step)
+ }
+ still.addEventListener('change',()=>{stop();show()});show()
+})();
 </script>
 </body>
 </html>
