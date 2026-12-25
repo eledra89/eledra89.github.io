@@ -68,10 +68,17 @@ main:has([value=Research]:checked) :is(li:not([data-t=Research]),section:not(:ha
 [id]{scroll-margin-top:24px}
 @media(max-width:900px){header,.past{grid-template-columns:minmax(0,1fr)}
 body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,20px,env(safe-area-inset-right));padding-bottom:calc(96px + env(safe-area-inset-bottom))}
-.jump{display:flex;position:fixed;z-index:1;inset:auto 0 0;background:var(--i);color:var(--g);padding:0 max(8px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(8px,env(safe-area-inset-left))}
+.jump{display:flex;position:fixed;z-index:1;inset:auto 0 0;background:var(--i);color:var(--g);border-top:3px solid #c93a28;padding:0 max(8px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(8px,env(safe-area-inset-left))}
 .jump a{flex:1 1 auto;margin:0;padding:12px 4px;text-align:center;text-decoration:none}
 .jump a:hover{color:inherit}.jump a:active{text-decoration:underline 2px}
-.jump a:focus-visible{outline-color:currentColor;outline-offset:-5px}}
+.jump a:focus-visible{outline-color:currentColor;outline-offset:-5px}
+.jump svg{position:absolute;left:-9px;bottom:100%;width:18px;height:43px;overflow:visible;pointer-events:none;transform:translateX(var(--x)) scaleX(var(--d,1))}
+.jump:not([style]) svg{display:none}}
+@media(max-width:900px) and (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}
+.walk svg g{animation:bob .28s infinite alternate ease-in-out}
+.walk .leg{transform-origin:0 -26px;animation:step .28s infinite alternate ease-in-out}.walk .leg+.leg{animation-direction:alternate-reverse}}
+@keyframes bob{from{transform:rotate(-3deg)}to{transform:translateY(-6px) rotate(4deg)}}
+@keyframes step{from{transform:rotate(-28deg)}to{transform:rotate(28deg)}}
 @media(max-width:600px){.road li{grid-template-columns:auto 1fr;gap:0 12px;padding:9px 0}.road li>span{grid-row:2;grid-column:1/-1}.road li>span:first-child{display:none}.road li i{text-align:left;grid-row:1}}
 </style>
 </head>
@@ -86,7 +93,7 @@ body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,
  </div>
  <img src="map.svg" width="3130" height="2030" alt="An inked fantasy map of the journey so far: a coast with a sea serpent, a northern keep, a watchtower town, chained towers in a storm, a crowned frog, and a half-built castle under a crane. A hooded traveller draws the road with a pen and stops where the paper is blank.">
 </header>
-<nav class="jump" aria-label="Sections"><a href="#top">Top</a><a href="#work">Work</a><a href="#education">Education</a><a href="#essays">Essays</a></nav>
+<nav class="jump" aria-label="Sections"><a href="#top">Top</a><a href="#work">Work</a><a href="#education">Education</a><a href="#essays">Essays</a><svg viewBox="-26 -154 66 158" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#10312f" stroke-width="2.6"><path class="leg" d="M-3-26L-8 0" stroke-width="6"/><path class="leg" d="M3-26L8 0" stroke-width="6"/><path fill="#c93a28" d="M3-74Q16-48 13-18L-20-12Q-24-46-7-74Z"/><path fill="#c93a28" d="M-10-68Q-18-98 4-96Q16-92 13-76Q4-68-10-68Z"/><ellipse cx="8" cy="-82" rx="5" ry="8" fill="#10312f"/><path d="M10-52L27-50" stroke-width="4"/><path d="M34 2L18-112" stroke-width="3"/><path fill="#a9cdbd" d="M23-74Q38-116 2-152Q-8-112 21-74Z"/><path d="M22-78Q18-118 2-150"/><path fill="#10312f" d="M35 4L28-15L37-16Z"/></g></svg></nav>
 <div class="past">
  <section id="work"><h2>Work</h2><ol>
   <li><span class="yr">2026 – now</span><span><b>Co-founder</b><small>Stealth AI startup</small></span></li>
@@ -153,5 +160,24 @@ body{padding-left:max(5vw,20px,env(safe-area-inset-left));padding-right:max(5vw,
   </ol></section>
  </div>
 </main>
+<script>
+// The traveller walks along the phone bar as the page scrolls.
+(()=>{
+ const bar=document.querySelector('.jump'),tabs=[...bar.querySelectorAll('a')];let last=scrollY,rest,due
+ const place=()=>{
+  due=0
+  if(!bar.offsetWidth)return
+  const y=scrollY,at=tabs.map(a=>{const s=document.querySelector(a.hash);return s?s.getBoundingClientRect().top+y-24:0})
+  const mid=a=>a.offsetLeft+a.offsetWidth/2
+  let i=at.findLastIndex(t=>t<=y+1);if(i<0)i=0
+  const next=tabs[i+1],f=next?Math.max(0,(y-at[i])/(at[i+1]-at[i])):0
+  bar.style.setProperty('--x',mid(tabs[i])+(next?f*(mid(next)-mid(tabs[i])):0)+'px')
+  if(y!==last){bar.style.setProperty('--d',y<last?-1:1);bar.classList.add('walk');clearTimeout(rest);rest=setTimeout(()=>bar.classList.remove('walk'),140)}
+  last=y
+ }
+ const queue=()=>{due||=requestAnimationFrame(place)}
+ addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);document.fonts.ready.then(place);place()
+})()
+</script>
 </body>
 </html>
